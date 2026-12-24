@@ -1,0 +1,8 @@
+{
+  "retrieval_date": "2026-12-24",
+  "dataset_url": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9/about_data",
+  "extract_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Ccomplaint_type%2Cborough%2Cstatus&%24where=agency%3D%27DPR%27+AND+created_date+%3E%3D+%272025-04-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-07-01T00%3A00%3A00%27&%24order=unique_key+ASC&%24limit=50000",
+  "count_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=count%28%2A%29&%24where=agency%3D%27DPR%27+AND+created_date+%3E%3D+%272025-04-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-07-01T00%3A00%3A00%27",
+  "source_count": 33970,
+  "sha256": "0b844617737cc3161659d659b707aef9b1b47ee2b99877174f62c5a238c16dbb"
+}

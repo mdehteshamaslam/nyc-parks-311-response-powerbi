@@ -1,0 +1,26 @@
+// Create these measures separately in FactRequest, after import and relationships.
+Service requests = COUNTROWS(FactRequest)
+
+Marked closed = SUM(FactRequest[ClosedFlag])
+
+Not marked closed = [Service requests] - [Marked closed]
+
+Closure rate = DIVIDE([Marked closed], [Service requests])
+
+Valid closed intervals = SUM(FactRequest[DurationValid])
+
+Median closure days =
+DIVIDE(
+    MEDIANX(FILTER(FactRequest, FactRequest[DurationValid] = 1), FactRequest[DurationHours]),
+    24
+)
+
+Within 7 days = SUM(FactRequest[Within7Flag])
+
+Within 7 days share of all requests = DIVIDE([Within 7 days], [Service requests])
+
+Over 30 days closed = SUM(FactRequest[Over30Flag])
+
+Over 30 days share of valid intervals = DIVIDE([Over 30 days closed], [Valid closed intervals])
+
+// This is creation-week cohort volume, not the number of requests closed in that week.

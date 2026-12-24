@@ -1,0 +1,13 @@
+field,rows,null_or_blank,distinct_nonblank
+RequestKey,33970,0,33970
+CreatedDate,33970,0,91
+CreatedTimestamp,33970,0,33696
+ClosedTimestamp,33970,4516,24163
+BoroughKey,33970,0,6
+ProblemKey,33970,0,11
+Status,33970,0,3
+ClosedFlag,33970,0,2
+DurationValid,33970,0,2
+DurationHours,33970,4518,28816
+Within7Flag,33970,0,2
+Over30Flag,33970,0,2

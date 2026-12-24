@@ -1,0 +1,8 @@
+field,rows,null_or_blank,distinct_nonblank
+unique_key,33970,0,33970
+created_date,33970,0,33696
+closed_date,33970,4516,24163
+agency,33970,0,1
+complaint_type,33970,0,11
+borough,33970,0,6
+status,33970,0,3

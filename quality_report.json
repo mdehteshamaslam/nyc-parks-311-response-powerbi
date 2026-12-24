@@ -1,0 +1,32 @@
+{
+  "source_rows": 33970,
+  "source_count_api": 33970,
+  "raw_exact_duplicate_rows": 0,
+  "fact_rows": 33970,
+  "duplicate_fact_keys": 0,
+  "missing_created": 0,
+  "raw_blank_closed_date": 4516,
+  "closed_parse_failures": 0,
+  "negative_duration_records": 0,
+  "status_counts": {
+    "Closed": 29452,
+    "In Progress": 4516,
+    "Unspecified": 2
+  },
+  "closed_timestamp_nonclosed_status": 2,
+  "closed_status_missing_or_invalid_duration": 0,
+  "unspecified_borough": 6,
+  "valid_durations": 29452,
+  "missing_analytical_duration": 4518,
+  "marked_closed": 29452,
+  "not_marked_closed": 4518,
+  "within_7d_all": 13540,
+  "over_30d_valid_closed": 10061,
+  "median_hours": 216.28055555555557,
+  "max_hours": 14854.729444444445,
+  "min_hours": 0.005555555555555556,
+  "closed_rate": 0.8670002943773918,
+  "within_7d_rate_all": 0.3985869885192817,
+  "source_sha256": "0b844617737cc3161659d659b707aef9b1b47ee2b99877174f62c5a238c16dbb",
+  "retrieval_date": "2026-12-24"
+}
